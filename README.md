@@ -11,7 +11,7 @@
 
 <img src="docs/media/drum_pad_ao_vivo.gif" width="380" alt="Drum Pad Machine em uso">
 
-🔊 **[Ouça a demonstração com som](https://github.com/felipnunes/Drum_pad_machine/raw/main/docs/media/drum_pad_ao_vivo.mp4)**
+🔊 **[Ouça a demonstração com som](https://github.com/felipnunes/Drum_pad_machine/raw/main/docs/media/drum_pad_tocando.mp4)**
 
 <sub>Gravação real do programa: uma música tocada ao vivo no teclado.</sub>
 
