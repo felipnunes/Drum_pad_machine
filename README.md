@@ -9,11 +9,11 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
 ![Ano](https://img.shields.io/badge/2021-projeto_de_estudo-lightgrey)
 
-<img src="docs/media/drum_pad.gif" width="380" alt="Drum Pad Machine em uso">
+<img src="docs/media/drum_pad_ao_vivo.gif" width="380" alt="Drum Pad Machine em uso">
 
-🔊 **[Ver a demonstração com som](https://github.com/felipnunes/Drum_pad_machine/raw/main/docs/media/drum_pad_demo.mp4)**
+🔊 **[Ouça a demonstração com som](https://github.com/felipnunes/Drum_pad_machine/raw/main/docs/media/drum_pad_ao_vivo.mp4)**
 
-<sub>Reprodução da tela do programa, montada com as imagens e os sons do próprio projeto.</sub>
+<sub>Gravação real do programa: uma música tocada ao vivo no teclado.</sub>
 
 </div>
 
